@@ -1,5 +1,7 @@
 {
   "gifts":[
-    { "id": "WELCOME-01", "to": "ALL", "gems": 1500, "msg": "설치 감사선물", "until": "2026-12-31" }
+    { "id": "WELCOME-01", "to": "ALL", "gems": 1500, "msg": "설치 감사선물", "until": "2026-12-31" },
+    { "id": "NOADS-01", "to": "VBDF-GPVE", "vip": true, "gems": 1500, "msg": "재선물" },
+    { "id": "NOADS-02", "to": "X6AR-RYR9", "vip": true, "gems": 1500, "msg": "재선물" }
   ]
 }
