@@ -3,6 +3,7 @@
     { "id": "WELCOME-01", "to": "ALL", "gems": 1500, "msg": "설치 감사선물", "until": "2026-12-31" },
     { "id": "NOADS-01", "to": "VBDF-GPVE", "vip": true, "noads": true, "gems": 1500, "msg": "재선물" },
     { "id": "NOADS-02", "to": "X6AR-RYR9", "vip": true, "noads": true, "gems": 1500, "msg": "재선물" },
-    { "id": "MOMO-01", "to": "TH43-XD8V", "msg": "광고제거", "noads": true }
+    { "id": "MOMO-01", "to": "TH43-XD8V", "msg": "광고제거", "noads": true },
+    { "id": "JG-01", "to": "5E8M-BNV4", "msg": "광고제거", "noads": true, "vip": true }
   ]
 }
