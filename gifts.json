@@ -5,6 +5,7 @@
     { "id": "NOADS-02", "to": "X6AR-RYR9", "vip": true, "noads": true, "gems": 1500, "msg": "재선물" },
     { "id": "MOMO-01", "to": "TH43-XD8V", "msg": "광고제거", "noads": true },
     { "id": "JG-01", "to": "5E8M-BNV4", "msg": "광고제거", "noads": true, "vip": true },
-    { "id": "ERR-01", "to": "X6AR-RYR9", "gold": 10e42, "gems": 3000, "msg": "오류보상지급" }
+    { "id": "ERR-01", "to": "X6AR-RYR9", "gold": 10e42, "gems": 3000, "msg": "오류보상지급" },
+    { "id": "NOADS-03", "to": "C2VV92CS", "vip": true, "noads": true, "gems": 1500, "msg": "재선물" }
   ]
 }
