@@ -27,6 +27,7 @@ https://insamgames.github.io/pixel-mercenary-gifts/gifts.json
 | 키 | 보상 | 예 |
 | --- | --- | --- |
 | `gems` | 보석 | `"gems": 3500` |
+| `gold` | 골드 | `"gold": 10000` |
 | `htix` | 영웅 소환권 | `"htix": 10` |
 | `etix` | 장비 소환권 | `"etix": 10` |
 | `ptix` | 펫 소환권 | `"ptix": 5` |
